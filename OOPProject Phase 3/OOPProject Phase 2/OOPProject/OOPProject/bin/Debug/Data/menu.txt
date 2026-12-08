@@ -1,0 +1,7 @@
+Standard|1|Rosemary Sea Salt Focaccia|Breads|8.00|False|Contains wheat|Olive oil focaccia with fresh rosemary.||
+Standard|2|Artisan Sourdough Boule|Breads|9.50|False|Contains wheat|Slow-fermented country sourdough.||
+Standard|3|Rustic Baguette|Breads|4.50|False|Contains wheat|Crisp crust, airy crumb.||
+Standard|4|Honey Butter Cinnamon Rolls (4pk)|Sweet Rolls|12.00|False|Contains wheat, dairy, egg|Four rolls glazed with honey butter.||
+Standard|5|Pecan Sticky Buns|Sweet Rolls|13.50|True|Contains TREE NUTS (pecans), wheat, dairy|Caramel pecan buns.||
+Seasonal|6|Pumpkin Spice Loaf|Seasonal Specials|11.00|False|Contains wheat, egg|Spiced pumpkin quick bread.|09-15|11-30
+Seasonal|7|Gingerbread Cookie Box|Seasonal Specials|15.00|False|Contains wheat, egg, molasses|A dozen iced gingerbread cookies.|12-01|01-06
